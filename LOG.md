@@ -3248,3 +3248,6 @@
 - secsi/hydra updated to version 9.9
 - secsi/metagoofil updated to version 20261128
 - secsi/psalm updated to version 7.23.0
+
+### [2026-11-29]
+- secsi/psalm updated to version 7.24.0
