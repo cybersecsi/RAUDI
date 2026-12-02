@@ -3254,3 +3254,6 @@
 
 ### [2026-11-30]
 - secsi/psalm updated to version 7.24.1
+
+### [2026-12-02]
+- secsi/dorks-eye updated to version 20261202
