@@ -3278,3 +3278,7 @@
 
 ### [2026-12-08]
 - secsi/psalm updated to version 7.31.0
+
+### [2026-12-09]
+- secsi/exiftool updated to version 13.67
+- secsi/psalm updated to version 7.32.0
