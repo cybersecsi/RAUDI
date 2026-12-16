@@ -3302,3 +3302,7 @@
 ### [2026-12-15]
 - secsi/exiftool updated to version 13.69
 - secsi/psalm updated to version 7.40.0
+
+### [2026-12-16]
+- secsi/psalm updated to version 7.42.0
+- secsi/sslscan updated to version 20261215
