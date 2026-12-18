@@ -3309,3 +3309,7 @@
 
 ### [2026-12-17]
 - secsi/psalm updated to version 7.43.0
+
+### [2026-12-18]
+- secsi/psalm updated to version 7.44.0
+- secsi/sslscan updated to version 20261217
