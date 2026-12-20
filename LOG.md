@@ -3317,3 +3317,6 @@
 ### [2026-12-19]
 - secsi/psalm updated to version 7.45.0
 - secsi/retire updated to version 6.1.3
+
+### [2026-12-20]
+- secsi/psalm updated to version 7.45.2
