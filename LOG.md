@@ -3324,3 +3324,6 @@
 ### [2026-12-21]
 - secsi/dorks-eye updated to version 20261220
 - secsi/psalm updated to version 7.46.0
+
+### [2026-12-22]
+- secsi/exiftool updated to version 13.70
