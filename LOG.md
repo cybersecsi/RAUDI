@@ -3343,3 +3343,8 @@
 
 ### [2026-12-27]
 - secsi/psalm updated to version 7.54.0
+
+### [2026-12-28]
+- secsi/dalfox updated to version 3.4.0
+- secsi/hakrevdns updated to version 20261227
+- secsi/psalm updated to version 7.56.1
