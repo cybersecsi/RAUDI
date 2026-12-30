@@ -3351,3 +3351,6 @@
 
 ### [2026-12-29]
 - secsi/psalm updated to version 7.58.0
+
+### [2026-12-30]
+- secsi/psalm updated to version 7.59.0
