@@ -3358,3 +3358,9 @@
 ### [2026-12-31]
 - secsi/exiftool updated to version 13.72
 - secsi/psalm updated to version 7.60.0
+
+### [2027-01-01]
+- secsi/apktool updated to version 3.1.0
+- secsi/dalfox updated to version 3.4.1
+- secsi/psalm updated to version 7.62.0
+- secsi/sslscan updated to version 20261231
